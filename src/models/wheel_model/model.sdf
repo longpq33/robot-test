@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <model name="wheel_model">
+    <link name="wheel_link">
+      <inertial>
+        <mass>0.1</mass>
+        <inertia>
+          <ixx>0.0041667</ixx>
+          <iyy>0.0041667</iyy>
+          <izz>0.0075</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <visual name="wheel_visual">
+        <geometry>
+          <cylinder>
+            <length>0.3</length>
+            <radius>0.5</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <emissive>0 1 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="wheel_collision">
+        <geometry>
+          <cylinder>
+            <length>0.3</length>
+            <radius>0.5</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>100</mu>
+              <mu2>100</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+    </link>
+  </model>
+</sdf>
